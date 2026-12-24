@@ -1,0 +1,6 @@
+{
+  "name": "Veilhollow",
+  "description": "Explore a misty 3D open-world mystery filled with ancient ruins, glowing relics, and hidden lore.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
